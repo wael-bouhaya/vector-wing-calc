@@ -2,6 +2,18 @@
 
 A Python-based CLI tool that calculates wind components for aviation operations. Determine crosswind and headwind values based on wind speed, direction, and runway heading to assess flight safety and operational feasibility.
 
+## Table of Contents
+
+- [Getting Started](#getting-started)
+  - [Requirements](#requirements)
+  - [Installation](#installation)
+- [Usage](#usage)
+  - [Example Workflow](#example-workflow)
+- [How It Works](#how-it-works)
+- [Features](#features)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## Getting Started
 
 ### Requirements
@@ -79,7 +91,18 @@ All inputs are validated for valid degree headings (0-360°) and non-negative wi
 
 ## Contributing
 
-Contributions are welcome! Feel free to submit issues or pull requests.
+Contributions are welcome! To contribute:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m 'Add your feature'`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
+
+Please ensure your code:
+- Follows PEP 8 style guidelines
+- Includes appropriate input validation
+- Handles errors gracefully
 
 ## License
 
