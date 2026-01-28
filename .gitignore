@@ -1,0 +1,23 @@
+# --- Python Specific ---
+# Excludes compiled files (speeds up Python but shouldn't be on GitHub)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environment & Dependencies ---
+# Crucial: Excludes your local virtual environment folders
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS Specific ---
+# Excludes system-specific clutter from Mac or Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- User-Specific ---
+# If you use VS Code or PyCharm, exclude their local settings
+.vscode/
+.idea/
